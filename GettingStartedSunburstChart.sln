@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37827.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GettingStartedSunburstChart", "GettingStartedSunburstChart\GettingStartedSunburstChart\GettingStartedSunburstChart.csproj", "{A3F12053-8EC8-43BA-8EC2-9E20787715D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GettingStartedSunburstChart.Client", "GettingStartedSunburstChart\GettingStartedSunburstChart.Client\GettingStartedSunburstChart.Client.csproj", "{3AE5E840-3721-4DAA-A3B1-F4DBD1E8B8A0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3F12053-8EC8-43BA-8EC2-9E20787715D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3F12053-8EC8-43BA-8EC2-9E20787715D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3F12053-8EC8-43BA-8EC2-9E20787715D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3F12053-8EC8-43BA-8EC2-9E20787715D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AE5E840-3721-4DAA-A3B1-F4DBD1E8B8A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AE5E840-3721-4DAA-A3B1-F4DBD1E8B8A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AE5E840-3721-4DAA-A3B1-F4DBD1E8B8A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AE5E840-3721-4DAA-A3B1-F4DBD1E8B8A0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FB956F16-B820-4960-A4ED-A2E31AB81344}
+	EndGlobalSection
+EndGlobal

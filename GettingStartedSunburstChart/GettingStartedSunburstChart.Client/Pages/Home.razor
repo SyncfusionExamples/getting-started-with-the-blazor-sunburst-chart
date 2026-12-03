@@ -1,0 +1,55 @@
+﻿@page "/"
+
+<PageTitle>Home</PageTitle>
+
+@rendermode InteractiveServer
+
+<SfSunburstChart TItem="NodeDetails"
+				 DataSource="@DataSource"
+				 IdMemberPath="@nameof(NodeDetails.Id)"
+			     ParentIdMemberPath="@nameof(NodeDetails.ParentId)"
+				 ValueMemberPath="@nameof(NodeDetails.Value)"
+				 LabelMemberPath="@nameof(NodeDetails.Name)"
+				 Width="100%"
+				 Height="500px">
+				 <SunburstDataLabelSettings Visible="true"></SunburstDataLabelSettings>
+</SfSunburstChart>
+
+@code {
+	public class NodeDetails
+	{
+		public string Id { get; set; } = string.Empty;
+		public string? ParentId { get; set; }
+		public string Name { get; set; } = string.Empty;
+		public double Value { get; set; }
+	}
+
+	public List<NodeDetails> DataSource = new()
+	{
+		new() { Id = "na", ParentId = "", Name = "America" },
+		new() { Id = "usa", ParentId = "na", Name = "USA" },
+		new() { Id = "mit", ParentId = "usa", Name = "MIT", Value = 100.0 },
+		new() { Id = "stanford", ParentId = "usa", Name = "Stanford", Value = 98.9 },
+		new() { Id = "harvard", ParentId = "usa", Name = "Harvard", Value = 97.7 },
+		new() { Id = "eu", ParentId = "", Name = "Europe" },
+		new() { Id = "uk", ParentId = "eu", Name = "UK" },
+		new() { Id = "imperial", ParentId = "uk", Name = "London", Value = 99.4 },
+		new() { Id = "oxford", ParentId = "uk", Name = "Oxford", Value = 97.9 },
+		new() { Id = "cambridge", ParentId = "uk", Name = "Cambridge", Value = 97.2 },
+		new() { Id = "switzerland", ParentId = "eu", Name = "Switzerland" },
+		new() { Id = "eth", ParentId = "switzerland", Name = "Zurich", Value = 96.7 },
+		new() { Id = "asia", ParentId = "", Name = "Asia" },
+		new() { Id = "singapore", ParentId = "asia", Name = "Singapore" },
+		new() { Id = "nus", ParentId = "singapore", Name = "NUOS", Value = 95.9 },
+		new() { Id = "china", ParentId = "asia", Name = "China" },
+		new() { Id = "tsinghua", ParentId = "china", Name = "Tsinghua", Value = 92.5 },
+		new() { Id = "peking", ParentId = "china", Name = "Peking", Value = 91.2 },
+		new() { Id = "hongkong", ParentId = "asia", Name = "Hong Kong" },
+		new() { Id = "hku", ParentId = "hongkong", Name = "University of Hong Kong", Value = 90.8 },
+		new() { Id = "oceania", ParentId = "", Name = "Oceania" },
+		new() { Id = "australia", ParentId = "oceania", Name = "Australia" },
+		new() { Id = "melbourne", ParentId = "australia", Name = "Melbourne", Value = 89.5 },
+		new() { Id = "unsw", ParentId = "australia", Name = "UNSW", Value = 88.2 },
+	};
+}
+
